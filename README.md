@@ -2,7 +2,7 @@
 
 BCA student at SCET, Surat. I build developer tools, desktop apps and embedded hardware, and I contribute bug fixes to open source.
 
-**13 merged pull requests in open source at Google (Angular), Red Hat (Quarkus, Keycloak) and ASML. 9 of those were found by [Arachnid](https://github.com/meetRaval09/arachnid), the bug finder I build.**
+**14 merged pull requests in open source at Google (Angular), Red Hat (Quarkus, Keycloak) and ASML. 10 of those were found by [Arachnid](https://github.com/meetRaval09/arachnid), the bug finder I build.**
 
 ### 🔧 Open-source contributions
 
@@ -33,11 +33,12 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 |---|---|---|
 | [#55325](https://github.com/keycloak/keycloak/pull/55325) | Three broken links in the contributor docs | Arachnid |
 
-**[ASML Labs](https://github.com/ASML-Labs)** (ASML's open-source projects): 1 merged
+**[ASML Labs](https://github.com/ASML-Labs)** (ASML's open-source projects): 2 merged
 
 | PR | Fix | Found by |
 |---|---|---|
 | [dagster-delta #67](https://github.com/ASML-Labs/dagster-delta/pull/67) | Four typos in the READMEs and a test comment | Arachnid |
+| [dagster-uc #55](https://github.com/ASML-Labs/dagster-uc/pull/55) | Three typos in code comments and CLI help text | Arachnid |
 
 **Issues reported** (found by Arachnid, fixed by the maintainers)
 
@@ -47,8 +48,8 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 
 ### 🚀 Projects
 
-- **[Arachnid](https://github.com/meetRaval09/arachnid)**: open-source bug finder and safe auto-fixer for web, Python, TypeScript and C projects. It found 10 real problems that are now fixed in Angular, Quarkus, Keycloak and ASML Labs.
-  `Python` `JavaScript` `TypeScript` `C` `Docker` `MCP`
+- **[Arachnid](https://github.com/meetRaval09/arachnid)**: open-source bug finder and safe auto-fixer for web, Python, TypeScript, C and Arduino / ESP32 / STM32 firmware. It applies a fix only when it can prove nothing else changed. It found 11 real problems that are now fixed in Angular, Quarkus, Keycloak and ASML Labs.
+  `Python` `JavaScript` `TypeScript` `C` `Embedded` `Docker` `MCP`
 - **[Parking Orchestrator](https://github.com/meetRaval09/Parking-Orchestrator)** *(in progress)*: a realistic miniature smart parking system with an automatic boom barrier, controlled from a laptop.
   `C++` `Python` `Embedded` `Tinkercad`
 - **[Pixel Tunes](https://github.com/meetRaval09/music_player_2003)**: a retro, pixel-style desktop music player widget inspired by early-2000s players, with Spotify playback and pixel cover-art animations.
