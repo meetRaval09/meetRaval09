@@ -2,7 +2,7 @@
 
 BCA student at SCET, Surat. I build developer tools, desktop apps and embedded hardware, and I contribute bug fixes to open source.
 
-**14 merged pull requests in open source at Google (Angular), Red Hat (Quarkus, Keycloak) and ASML. 10 of those were found by [Arachnid](https://github.com/meetRaval09/arachnid), the bug finder I build.**
+**15 merged pull requests in open source at Google (Angular), Red Hat (Quarkus, Keycloak) and ASML. 11 of those were found by [Arachnid](https://github.com/meetRaval09/arachnid), the bug finder I build.**
 
 ### 🔧 Open-source contributions
 
@@ -12,7 +12,7 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 |---|---|---|
 | [#72149](https://github.com/angular/angular/pull/72149) | Project zip download on angular.dev kept its memory forever (object URL never revoked), also released in 22.3.x | Arachnid |
 
-**[Quarkus](https://github.com/quarkusio/quarkus)** (Red Hat's Java framework): 10 merged
+**[Quarkus](https://github.com/quarkusio/quarkus)** (Red Hat's Java framework): 11 merged
 
 | PR | Fix | Found by |
 |---|---|---|
@@ -26,6 +26,7 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 | [#58600](https://github.com/quarkusio/quarkus/pull/58600) | Typo in the WebAuthn security guide (Quarkus 4.1) | me |
 | [#58609](https://github.com/quarkusio/quarkus/pull/58609) | Five typos in code comments and READMEs (Quarkus 4.1) | Arachnid |
 | [#58610](https://github.com/quarkusio/quarkus/pull/58610) | Two CSS rules in the docs stylesheet that had no effect (Quarkus 4.1) | Arachnid |
+| [#59356](https://github.com/quarkusio/quarkus/pull/59356) | OIDC Dev UI page added a new router listener on every visit, so one address change ran its handler again and again (Quarkus 4.1) | Arachnid |
 
 **[Keycloak](https://github.com/keycloak/keycloak)** (Red Hat's identity and access server): 1 merged
 
@@ -38,7 +39,7 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 | PR | Fix | Found by |
 |---|---|---|
 | [dagster-delta #67](https://github.com/ASML-Labs/dagster-delta/pull/67) | Four typos in the READMEs and a test comment | Arachnid |
-| [dagster-uc #55](https://github.com/ASML-Labs/dagster-uc/pull/55) | Three typos in code comments and CLI help text | Arachnid |
+| [dagster-uc #55](https://github.com/ASML-Labs/dagster-uc/pull/55) | Two typos in code comments and CLI help text | Arachnid |
 
 **Issues reported** (found by Arachnid, fixed by the maintainers)
 
@@ -48,8 +49,8 @@ BCA student at SCET, Surat. I build developer tools, desktop apps and embedded h
 
 ### 🚀 Projects
 
-- **[Arachnid](https://github.com/meetRaval09/arachnid)**: open-source bug finder and safe auto-fixer for web, Python, TypeScript, C and Arduino / ESP32 / STM32 firmware. It applies a fix only when it can prove nothing else changed. It found 11 real problems that are now fixed in Angular, Quarkus, Keycloak and ASML Labs.
-  `Python` `JavaScript` `TypeScript` `C` `Embedded` `Docker` `MCP`
+- **[Arachnid](https://github.com/meetRaval09/arachnid)**: open-source bug finder and safe auto-fixer for web, Python, TypeScript, C, C++ and Arduino / ESP32 / STM32 firmware. It applies a fix only when it can prove nothing else changed. It found 12 real problems that are now fixed in Angular, Quarkus, Keycloak and ASML Labs.
+  `Python` `JavaScript` `TypeScript` `C` `C++` `Embedded` `Docker` `MCP`
 - **[Parking Orchestrator](https://github.com/meetRaval09/Parking-Orchestrator)** *(in progress)*: a realistic miniature smart parking system with an automatic boom barrier, controlled from a laptop.
   `C++` `Python` `Embedded` `Tinkercad`
 - **[Pixel Tunes](https://github.com/meetRaval09/music_player_2003)**: a retro, pixel-style desktop music player widget inspired by early-2000s players, with Spotify playback and pixel cover-art animations.
